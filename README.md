@@ -5,5 +5,11 @@ A fun terminal app that prints random Linux jokes with colors.
 
 ## Install
 
-```bash
-make install
+Option 1: Run locally (no admin needed)
+Clone the repo or download the files:
+git clone https://github.com/yourusername/linux-joke.git
+cd linux-joke
+Make the script executable:
+chmod +x linux-joke.sh
+Run it:
+./linux-joke.sh
