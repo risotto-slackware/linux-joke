@@ -1,0 +1,15 @@
+# Makefile for installing/uninstalling linux-joke
+
+PREFIX ?= /usr/local
+BINDIR ?= $(PREFIX)/bin
+
+install:
+	@echo "Installing linux-joke..."
+	@cp linux-joke.sh $(BINDIR)/linux-joke
+	@chmod +x $(BINDIR)/linux-joke
+	@echo "Done! Run 'linux-joke' from anywhere."
+
+uninstall:
+	@echo "Removing linux-joke..."
+	@rm -f $(BINDIR)/linux-joke
+	@echo "Done!"
